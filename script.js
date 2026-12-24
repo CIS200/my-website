@@ -70,3 +70,35 @@ if (reportPages) {
         count.textContent = Math.min(page, 30);
     }, { passive: true });
 }
+
+// Alumni map: picking a city on the map or in the list highlights both
+const cityList = document.querySelector('.cities');
+if (cityList) {
+    const highlight = () => {
+        const open = cityList.querySelector('details[open]');
+        document.querySelectorAll('.dot').forEach(dot => {
+            dot.classList.toggle('on', Boolean(open) && dot.dataset.city === open.dataset.city);
+        });
+    };
+
+    cityList.querySelectorAll('details').forEach(item => {
+        item.addEventListener('toggle', () => {
+            if (item.open) {
+                cityList.querySelectorAll('details[open]').forEach(other => {
+                    if (other !== item) other.open = false;
+                });
+            }
+            highlight();
+        });
+    });
+
+    document.querySelectorAll('.dot').forEach(dot => {
+        dot.addEventListener('click', () => {
+            const item = cityList.querySelector(`[data-city="${dot.dataset.city}"]`);
+            item.open = true;
+            cityList.scrollTop = item.offsetTop - cityList.offsetTop;
+        });
+    });
+
+    highlight();
+}

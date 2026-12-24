@@ -86,6 +86,11 @@ section p + p { margin-top: 16px; }
 .menu-btn span { display: block; width: 26px; height: 2px; background: var(--navy); }
 .menu-btn span + span { margin-top: 6px; }
 
+/* Dropdown under a menu item */
+.has-subnav { position: relative; }
+.site-header .subnav { position: absolute; top: 100%; left: -18px; display: block; padding: 12px 18px; background: #fff; border: 1px solid var(--rule); visibility: hidden; opacity: 0; }
+.has-subnav:hover .subnav, .has-subnav:focus-within .subnav { visibility: visible; opacity: 1; }
+
 /* Home page only: the menu sits on top of the photo */
 .site-header.over-photo { position: absolute; left: 0; right: 0; padding: 14px 72px; background: none; border: 0; }
 
@@ -186,6 +191,36 @@ section p + p { margin-top: 16px; }
 section p.role + p { margin-top: 8px; }
 section p.links { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 18px; margin-top: 8px; }
 
+/* Competition */
+.stats.four { grid-template-columns: repeat(4, 1fr); }
+h3.spaced { margin-top: 32px; }
+.spaced + .rows { margin-top: 20px; }
+h2.gap { margin-top: 56px; }
+.bullets { list-style: disc; padding-left: 24px; margin-top: 12px; }
+.points div { grid-template-columns: 1fr auto; }
+
+/* Alumni map */
+.map-grid { display: grid; grid-template-columns: 2.1fr 1fr; gap: 40px; align-items: start; margin-top: 32px; }
+.firm-map { display: block; width: 100%; height: auto; overflow: visible; }
+.firm-map .states { fill: #cfd8e2; }
+.firm-map .canada, .europe path { fill: #e3e7ec; }
+.europe path { stroke: var(--tint); }
+.europe rect { fill: none; stroke: #c3cad2; }
+.firm-map .borders { fill: none; stroke: var(--tint); stroke-width: 1.2; }
+.dot { cursor: pointer; }
+.dot circle { fill: var(--navy); stroke: #fff; stroke-width: 1.5; }
+.dot:hover circle, .dot.on circle { fill: var(--maize); stroke: var(--navy); }
+.dot text { fill: var(--navy); font-size: 19px; font-weight: 500; paint-order: stroke; stroke: var(--tint); stroke-width: 4px; stroke-linejoin: round; }
+.dot.on text { font-weight: 700; }
+.cities { max-height: 520px; overflow-y: auto; border-top: 1px solid var(--rule); }
+.cities details { border-bottom: 1px solid var(--rule); }
+.cities summary { display: flex; justify-content: space-between; padding: 9px 4px; color: var(--navy); font-size: 21px; cursor: pointer; list-style: none; }
+.cities summary::-webkit-details-marker { display: none; }
+.cities summary:hover { background: #e8ebef; }
+.cities summary span { font-variant-numeric: lining-nums; }
+.cities details[open] summary { font-weight: 600; }
+.cities details p { padding: 0 4px 14px; font-size: 18px; }
+
 /* Apply */
 .facts { margin-top: 28px; }
 .facts div { display: grid; grid-template-columns: 180px 1fr; padding: 8px 0; border-top: 1px solid var(--rule); }
@@ -220,6 +255,7 @@ section p.links { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 18px
     .site-header nav.open { display: block; }
     .site-header ul { display: block; }
     .site-header li a { display: inline-block; padding: 10px 0; font-size: 20px; }
+    .site-header .subnav { position: static; visibility: visible; opacity: 1; padding: 0 0 0 20px; border: 0; }
     .presidents { grid-template-columns: 1fr; }
     .board { grid-template-columns: repeat(3, 1fr); }
 }
@@ -239,12 +275,17 @@ section p.links { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 18px
     .hero::after { background: linear-gradient(rgba(0, 28, 56, 0) 12%, rgba(0, 28, 56, 0.6) 35%, rgba(0, 28, 56, 0.45)); }
     .hero-text { left: 20px; top: 28%; }
     .hero-text p { font-size: 19px; }
-    .stats { grid-template-columns: 1fr; gap: 24px; }
+    .stats, .stats.four { grid-template-columns: 1fr; gap: 24px; }
+    .stats.four { grid-template-columns: 1fr 1fr; }
+    .points div { grid-template-columns: 1fr auto; }
     .stats dd { font-size: 42px; }
     .photo-strip img { height: 240px; }
     .marquee li { width: 110px; margin-right: 40px; }
     .marquees { gap: 32px; }
-    .split, .fund, .cols-3, .report { grid-template-columns: 1fr; gap: 36px; }
+    .split, .fund, .cols-3, .report, .map-grid { grid-template-columns: 1fr; gap: 36px; }
+    .dot text { font-size: 0; }
+    .dot circle { stroke-width: 3; }
+    .cities { max-height: none; }
     .report > div:last-child { order: -1; }
     .report-pages { height: 70vh; padding: 8px; }
     .quote blockquote { font-size: 22px; }
