@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Apply — GIC</title>
   <meta name="description" content="Apply to the Global Investments Committee at the University of Michigan. Open to all U-M undergraduates, with no investing experience required.">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
@@ -15,438 +15,105 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 </head>
-
 <body>
 
-  <nav>
-    <a href="index.html" class="nav-logo">
-      <span class="logo-mark">GIC</span>
-      <span class="logo-sub">GLOBAL<br>INVESTMENTS<br>COMMITTEE</span>
-    </a>
-
-    <ul class="nav-links">
+<header class="site-header">
+  <a href="index.html" class="logo"><img src="LOGO.svg" alt="Global Investments Committee" width="762" height="314"></a>
+  <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+  <nav id="site-nav">
+    <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="who-we-are.html">Who We Are</a></li>
+      <li><a href="who-we-are.html">About Us</a></li>
       <li><a href="membership.html">Membership Experience</a></li>
       <li><a href="fund.html">Investment Fund</a></li>
       <li><a href="leadership.html">Leadership</a></li>
       <li><a href="alumni.html">Alumni</a></li>
+      <li><a href="apply.html" class="active" aria-current="page">Apply</a></li>
     </ul>
-
-    <div class="nav-right">
-      <a href="apply.html" class="nav-apply">Apply</a>
-    </div>
-
-    <button class="mobile-menu-btn" aria-label="Toggle menu">
-      <span></span>
-      <span></span>
-      <span></span>
-    </button>
   </nav>
-
-
-  <div class="page-hero">
-    <div class="page-hero-inner">
-      <div class="page-eyebrow">&sect; 06 &mdash; Apply</div>
-
-      <h1>Join <em>GIC.</em></h1>
-
-      <p class="page-hero-sub">
-        Each semester, GIC recruits undergraduate students with diverse backgrounds
-        from all colleges at the University of Michigan who have a passion for learning.
-        No prior investing experience or knowledge is required.​
-      </p>
-    </div>
-  </div>
-
-
-  <div class="apply-section">
-    <div class="section">
-
-      <div
-        class="section-label reveal"
-        style="color: rgba(255,255,255,0.3);"
-      >
-        Recruitment Process
-      </div>
-
-
-      <div class="content-grid" style="margin-bottom: 4rem;">
-
-        <div class="reveal">
-
-          <p class="apply-description">
-            You do not need to be a finance major or have prior investing experience
-            to apply to GIC. We are looking for students who are curious, thoughtful,
-            and genuinely interested in markets. What matters most is your willingness
-            to learn and contribute.
-          </p>
-
-          <div class="apply-details">
-
-            <div class="apply-detail">
-              <strong>Who Can Apply</strong>
-              <p>All U-M undergraduates</p>
-            </div>
-
-            <div class="apply-detail">
-              <strong>Applications Open</strong>
-              <p>Each semester</p>
-            </div>
-
-            <div class="apply-detail">
-              <strong>Timeline</strong>
-              <p>~2 week process</p>
-            </div>
-
-          </div>
-
-          <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSfUFmDXgBMZ6zTbFeN_pJZKUtCstyvXwDoYqNSZCPOT_bpjXQ/viewform"
-            target="_blank"
-            class="apply-btn"
-          >
-            APPLY NOW &rarr;
-          </a>
-
-          <a
-            href="https://docs.google.com/forms/d/e/1FAIpQLSfRx6rwAYnEaRYj4vNfYZEjSX5UlHf29NL3RQj0yEGGLcLCfg/viewform?usp=publish-editor"
-            target="_blank"
-            class="apply-btn-secondary"
-          >
-            INTEREST FORM &rarr;
-          </a>
-
-        </div>
-
-
-        <div class="feature-list reveal d1">
-
-          <div
-            class="feature-item"
-            style="border-color: rgba(255,255,255,0.08); color: var(--white);"
-          >
-            <div class="feature-num">01</div>
-
-            <h4 style="color: var(--white);">
-              Written Application
-            </h4>
-
-            <p style="color: rgba(255,255,255,0.5);">
-              Submit your resume, a short personal statement, and answers to
-              application questions.
-            </p>
-          </div>
-
-
-          <div
-            class="feature-item"
-            style="border-color: rgba(255,255,255,0.08); color: var(--white);"
-          >
-            <div class="feature-num">02</div>
-
-            <h4 style="color: var(--white);">
-              First-Round Interview
-            </h4>
-
-            <p style="color: rgba(255,255,255,0.5);">
-              Behavioral and fit-based interview with current members to assess
-              interest, curiosity, and potential.
-            </p>
-          </div>
-
-
-          <div
-            class="feature-item"
-            style="border-color: rgba(255,255,255,0.08); color: var(--white);"
-          >
-            <div class="feature-num">03</div>
-
-            <h4 style="color: var(--white);">
-              Second-Round Interview
-            </h4>
-
-            <p style="color: rgba(255,255,255,0.5);">
-              A more in-depth interview designed to assess how you think,
-              communicate, and approach investment-related questions.
-            </p>
-          </div>
-
-        </div>
-
-      </div>
-
-
-      <!-- Recruitment Timeline -->
-
-      <div
-        class="section-label reveal"
-        style="color: rgba(255,255,255,0.3);"
-      >
-        Fall 2026 Recruitment Events
-      </div>
-
-
-      <div class="timeline reveal">
-
-        <!-- Festifall -->
-        <div class="timeline-item">
-
-          <div class="timeline-date">
-            <div class="timeline-date-main">Sept 2</div>
-            <div class="timeline-date-time">
-              Tue &middot; 6:00–8:00 PM
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="timeline-event-name">
-              Festifall
-            </div>
-            <div class="timeline-event-location">
-              Central Campus
-            </div>
-          </div>
-
-        </div>
-
-
-        <!-- BBA Meet The Clubs -->
-        <div class="timeline-item">
-
-          <div class="timeline-date">
-            <div class="timeline-date-main">Sept 8</div>
-            <div class="timeline-date-time">
-              Tue &middot; 5:30–7:30 PM
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="timeline-event-name">
-              BBA Meet The Clubs
-            </div>
-            <div class="timeline-event-location">
-              Ross Winter Garden
-            </div>
-          </div>
-
-        </div>
-
-
-        <!-- Mass Meeting -->
-        <div class="timeline-item">
-
-          <div class="timeline-date">
-            <div class="timeline-date-main">Sept 11</div>
-            <div class="timeline-date-time">
-              Fri &middot; 9:00–10:00 PM
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="timeline-event-name">
-              Mass Meeting
-            </div>
-            <div class="timeline-event-location">
-              Robertson Auditorium
-            </div>
-          </div>
-
-        </div>
-
-
-        <!-- Pitch Workshop -->
-        <div class="timeline-item">
-
-          <div class="timeline-date">
-            <div class="timeline-date-main">Sept 18</div>
-            <div class="timeline-date-time">
-              Fri &middot; 10:30–12:00 PM
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="timeline-event-name">
-              Pitch Workshop
-            </div>
-            <div class="timeline-event-location">
-              R2230
-            </div>
-          </div>
-
-        </div>
-
-
-        <!-- GICoffee Chats -->
-        <div class="timeline-item">
-
-          <div class="timeline-date">
-            <div class="timeline-date-main">Sept 18</div>
-            <div class="timeline-date-time">
-              Sat &middot; 2:00–4:00 PM
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="timeline-event-name">
-              GICoffee Chats
-            </div>
-            <div class="timeline-event-location">
-              B3560
-            </div>
-          </div>
-
-        </div>
-
-
-        <!-- Interviewing 101 -->
-        <div class="timeline-item">
-
-          <div class="timeline-date">
-            <div class="timeline-date-main">Sept 20</div>
-            <div class="timeline-date-time">
-              Sun &middot; 1:00–2:30 PM
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="timeline-event-name">
-              Interviewing 101 w/ MII
-            </div>
-            <div class="timeline-event-location">
-              Blau Colloquium            </div>
-          </div>
-
-        </div>
-
-
-        <!-- Application Office Hours -->
-        <div class="timeline-item">
-
-          <div class="timeline-date">
-            <div class="timeline-date-main">Sept 20</div>
-            <div class="timeline-date-time">
-              Sun &middot; 1:00–2:30 PM
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="timeline-event-name">
-              Application Office Hours
-            </div>
-            <div class="timeline-event-location">
-              Virtual
-            </div>
-          </div>
-
-        </div>
-
-
-        <!-- Application Deadline -->
-        <div class="timeline-item">
-
-          <div class="timeline-date">
-            <div class="timeline-date-main">Sept 20</div>
-            <div class="timeline-date-time">
-              Sun &middot; 9:00 PM EST
-            </div>
-          </div>
-
-          <div class="timeline-content">
-            <div class="timeline-event-name">
-              Application Deadline
-            </div>
-            <div
-              class="timeline-event-location"
-              style="color: var(--gold);"
-            >
-              Submit via the link above
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-
-
-  <div class="contact-band">
-
-    <div class="cb-cell">
-      <div class="cb-label">
-        General Inquiries
-      </div>
-
-      <div class="cb-value">
-        <a href="mailto:giceboard@umich.edu">
-          giceboard@umich.edu
-        </a>
+</header>
+
+<main>
+<div class="wrap page-title">
+  <h1>Join GIC</h1>
+</div>
+
+<section class="wrap ruled split">
+    <div>
+      <h2>Recruitment Process</h2>
+      <p>You do not need to be a finance major or have prior investing experience to apply to GIC. We are looking for students who are curious, thoughtful, and genuinely interested in markets. What matters most is your willingness to learn and contribute.</p>
+      <dl class="facts">
+        <div><dt>Who Can Apply</dt><dd>All U-M undergraduates</dd></div>
+        <div><dt>Applications Open</dt><dd>Each semester</dd></div>
+        <div><dt>Timeline</dt><dd>~2 week process</dd></div>
+      </dl>
+      <div class="btn-row">
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfUFmDXgBMZ6zTbFeN_pJZKUtCstyvXwDoYqNSZCPOT_bpjXQ/viewform" target="_blank" rel="noopener" class="btn">Apply Now</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfRx6rwAYnEaRYj4vNfYZEjSX5UlHf29NL3RQj0yEGGLcLCfg/viewform?usp=publish-editor" target="_blank" rel="noopener" class="btn btn-outline">Interest Form</a>
       </div>
     </div>
+    <ol class="steps">
+      <li><h3>Written Application</h3><p>Submit your resume, a short personal statement, and answers to application questions.</p></li>
+      <li><h3>First-Round Interview</h3><p>Behavioral and fit-based interview with current members to assess interest, curiosity, and potential.</p></li>
+      <li><h3>Second-Round Interview</h3><p>A more in-depth interview designed to assess how you think, communicate, and approach investment-related questions.</p></li>
+    </ol>
+</section>
 
+<section class="wrap ruled">
+  <h2>Fall 2026 Recruitment Events</h2>
+  <ul class="events">
+    <li><strong>Sept 2</strong><span>Tue, 6:00–8:00 PM</span><span class="event-name">Festifall</span><span>Central Campus</span></li>
+    <li><strong>Sept 8</strong><span>Tue, 5:30–7:30 PM</span><span class="event-name">BBA Meet The Clubs</span><span>Ross Winter Garden</span></li>
+    <li><strong>Sept 11</strong><span>Fri, 9:00–10:00 PM</span><span class="event-name">Mass Meeting</span><span>Robertson Auditorium</span></li>
+    <li><strong>Sept 18</strong><span>Fri, 10:30–12:00 PM</span><span class="event-name">Pitch Workshop</span><span>R2230</span></li>
+    <li><strong>Sept 18</strong><span>Sat, 2:00–4:00 PM</span><span class="event-name">GICoffee Chats</span><span>B3560</span></li>
+    <li><strong>Sept 20</strong><span>Sun, 1:00–2:30 PM</span><span class="event-name">Interviewing 101 w/ MII</span><span>Blau Colloquium</span></li>
+    <li><strong>Sept 20</strong><span>Sun, 1:00–2:30 PM</span><span class="event-name">Application Office Hours</span><span>Virtual</span></li>
+    <li><strong>Sept 20</strong><span>Sun, 9:00 PM EST</span><span class="event-name">Application Deadline</span><span>Submit via the link above</span></li>
+  </ul>
+</section>
+</main>
 
-    <div class="cb-cell">
-      <div class="cb-label">
-        Instagram
-      </div>
-
-      <div class="cb-value">
-        <a
-          href="https://www.instagram.com/gicumich/"
-          target="_blank"
-        >
-          @gicumich
-        </a>
-      </div>
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <img src="LOGO.svg" alt="Global Investments Committee" width="762" height="314" class="footer-logo">
+      <ul class="social">
+        <li><a href="https://www.linkedin.com/company/global-investment-club/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 9h3.6v11H4zM5.8 3.6a2.1 2.1 0 1 1 0 4.2 2.1 2.1 0 0 1 0-4.2zM10 9h3.4v1.5c.6-1 1.8-1.8 3.4-1.8 3 0 4.2 1.9 4.2 5V20h-3.6v-5.6c0-1.6-.5-2.6-1.8-2.6-1.4 0-2 1-2 2.6V20H10z"/></svg></a></li>
+        <li><a href="https://www.instagram.com/gicumich/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.7"/><circle cx="16.6" cy="7.4" r=".6" fill="currentColor"/></svg></a></li>
+        <li><a href="mailto:giceboard@umich.edu" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg></a></li>
+      </ul>
     </div>
-
-
-    <div class="cb-cell">
-      <div class="cb-label">
-        LinkedIn
-      </div>
-
-      <div class="cb-value">
-        <a
-          href="https://www.linkedin.com/company/global-investment-club/"
-          target="_blank"
-        >
-          Global Investments Committee
-        </a>
-      </div>
-    </div>
-
-  </div>
-
-
-  <footer>
-
-    <div class="footer-logo-group">
-      <span class="footer-logo">gic</span>
-      <span class="footer-logo-sub">Est. 2005</span>
-    </div>
-
     <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="who-we-are.html">Who We Are</a>
-      <a href="membership.html">Membership</a>
-      <a href="fund.html">Fund</a>
-      <a href="leadership.html">Leadership</a>
-      <a href="alumni.html">Alumni</a>
-      <a href="apply.html">Apply</a>
+      <div>
+        <h2>Who We Are</h2>
+        <ul>
+          <li><a href="who-we-are.html">About Us</a></li>
+          <li><a href="leadership.html">Leadership</a></li>
+          <li><a href="alumni.html">Alumni</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>What We Do</h2>
+        <ul>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="fund.html">Fund</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Get in Touch</h2>
+        <ul>
+          <li><a href="apply.html">Apply</a></li>
+          <li><strong>Email</strong><a href="mailto:giceboard@umich.edu">giceboard@umich.edu</a></li>
+          <li><strong>Instagram</strong><a href="https://www.instagram.com/gicumich/" target="_blank" rel="noopener">@gicumich</a></li>
+        </ul>
+      </div>
     </div>
+  </div>
+  <p class="wrap copyright">&copy; 2026 Global Investments Committee. Est. 2005</p>
+</footer>
 
-    <div class="footer-copy">
-      &copy; 2026 Global Investments Committee
-    </div>
-
-  </footer>
-
-
-  <script src="script.js"></script>
-
+<script src="script.js"></script>
 <script>
   window.va = window.va || function () {
     (window.vaq = window.vaq || []).push(arguments);
