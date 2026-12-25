@@ -39,6 +39,7 @@ section p + p { margin-top: 16px; }
 
 .tint { background: var(--tint); }
 .split { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.split p strong { font-weight: 600; color: var(--navy); }
 .split > img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
 .cols-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
 
@@ -188,12 +189,13 @@ section p + p { margin-top: 16px; }
 .report-count { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); padding: 4px 14px; background: var(--navy); color: #fff; font-size: 15px; white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
 
 /* Leadership */
-.presidents { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-.presidents > div { display: grid; grid-template-columns: 176px 1fr; gap: 22px; align-items: start; }
+.presidents { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; font-size: 15px; line-height: 1.5; }
+.presidents > div { display: grid; grid-template-columns: 144px 1fr; gap: 20px; align-items: start; }
 .presidents img { width: 100%; aspect-ratio: 1; object-fit: cover; }
-.board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px 28px; margin-top: 48px; }
-.board img { width: 176px; max-width: 100%; aspect-ratio: 1; object-fit: cover; margin-bottom: 14px; }
-.presidents h2, .board h2 { margin-bottom: 0; font-size: 20px; font-weight: 500; }
+.board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px 28px; margin-top: 40px; font-size: 15px; line-height: 1.5; }
+.board img { width: 144px; max-width: 100%; aspect-ratio: 1; object-fit: cover; margin-bottom: 14px; }
+.presidents h2, .board h2 { margin-bottom: 0; font-size: 18px; font-weight: 500; }
+.presidents p, .board p, section .presidents p.links, section .board p.links { font-size: 15px; }
 section p.role + p { margin-top: 8px; }
 section p.links { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 16px; margin-top: 8px; }
 
@@ -209,6 +211,9 @@ h2.gap { margin-top: 56px; }
 .map-grid { display: grid; grid-template-columns: 2.1fr 1fr; gap: 40px; align-items: start; margin-top: 32px; }
 .firm-map { display: block; width: 100%; height: auto; overflow: visible; }
 .firm-map .states { fill: #cfd8e2; }
+.firm-map .covered { fill: #a9bacd; stroke: var(--tint); stroke-width: 0.6; }
+.cities p strong { font-weight: 600; color: var(--navy); }
+.cities details p + p { margin-top: -6px; }
 .firm-map .canada, .europe path { fill: #e3e7ec; }
 .europe path { stroke: var(--tint); }
 .europe rect { fill: none; stroke: #c3cad2; }
@@ -226,6 +231,15 @@ h2.gap { margin-top: 56px; }
 .cities summary span { font-variant-numeric: lining-nums; }
 .cities details[open] summary { font-weight: 600; }
 .cities details p { padding: 0 4px 12px; font-size: 16px; }
+
+.ruled .dot text { stroke: #fff; }
+
+/* Members map */
+.member-map { display: block; width: 100%; height: auto; margin-top: 28px; overflow: visible; }
+.member-map .land { fill: #d5dce5; stroke: #fff; stroke-width: 0.6; }
+.pin path { fill: var(--navy); stroke: #fff; stroke-width: 0.8; }
+.pin circle { fill: var(--maize); }
+.member-map text { fill: var(--navy); font-size: 13px; font-weight: 500; paint-order: stroke; stroke: #fff; stroke-width: 3px; stroke-linejoin: round; }
 
 /* Apply */
 .facts { margin-top: 28px; }
@@ -294,6 +308,8 @@ h2.gap { margin-top: 56px; }
     .marquees { gap: 32px; }
     .split, .fund, .cols-3, .report, .map-grid { grid-template-columns: 1fr; gap: 36px; }
     .dot text { font-size: 0; }
+    .member-map text { font-size: 0; }
+    .pin path, .pin circle { transform: scale(1.5); }
     .dot circle { stroke-width: 3; }
     .cities { max-height: none; }
     .report > div:last-child { order: -1; }
@@ -305,9 +321,8 @@ h2.gap { margin-top: 56px; }
     .banner h1 { font-size: 32px; }
     .rows div { grid-template-columns: 1fr; gap: 6px; }
     .board { grid-template-columns: 1fr 1fr; gap: 32px 18px; }
-    .board h2 { font-size: 19px; }
     .presidents > div { grid-template-columns: 1fr; gap: 14px; }
-    .presidents img { width: calc(50% - 9px); }
+    .presidents img { width: 144px; }
     .facts div { grid-template-columns: 160px 1fr; }
     .events li { grid-template-columns: 80px 1fr; gap: 2px 16px; }
     .events li span:nth-child(n+3) { grid-column: 2; }

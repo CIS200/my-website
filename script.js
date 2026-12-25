@@ -71,7 +71,7 @@ if (reportPages) {
     }, { passive: true });
 }
 
-// Alumni map: picking a city on the map or in the list highlights both
+// Maps: picking a place on the map or in the list highlights both
 const cityList = document.querySelector('.cities');
 if (cityList) {
     const highlight = () => {
