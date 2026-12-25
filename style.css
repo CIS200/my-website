@@ -102,8 +102,26 @@ section p + p { margin-top: 16px; }
 .hero-text p { font-size: 18px; }
 .hero-text h1 { max-width: 6em; margin-top: 12px; font-size: clamp(42px, 4.2vw, 62px); font-weight: 400; line-height: 1.14; color: #fff; }
 
-.quote blockquote { font-size: 21px; line-height: 1.5; color: var(--navy); max-width: 36em; }
+.quote { text-align: center; }
+.quote::before { content: '\201C'; display: block; height: 44px; color: var(--maize); font-size: 96px; line-height: 1; }
+.quote blockquote { max-width: 34em; margin: 0 auto; color: var(--navy); font-size: 22px; font-style: italic; line-height: 1.55; text-wrap: pretty; }
 .quote figcaption { margin-top: 24px; }
+
+/* Pitch Competitions timeline */
+.title-band { padding: 72px 0 40px; background: var(--navy); }
+.title-band h1 { color: #fff; }
+.timeline li { display: grid; grid-template-columns: 150px 1fr; gap: 64px; position: relative; padding-bottom: 56px; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before { content: ''; position: absolute; top: 14px; bottom: -14px; left: 181px; width: 1px; background: var(--rule); }
+.timeline li:last-child::before { bottom: 0; }
+.timeline li::after { content: ''; position: absolute; top: 9px; left: 176px; width: 11px; height: 11px; border-radius: 50%; background: var(--maize); border: 2px solid var(--navy); }
+.timeline .when { color: var(--navy); font-size: 21px; font-weight: 500; line-height: 1.4; }
+.timeline h2 { margin-bottom: 10px; font-size: 24px; }
+.timeline .link { display: inline-block; margin-top: 18px; }
+.figures { display: flex; flex-wrap: wrap; gap: 16px 48px; margin-top: 18px; color: var(--navy); }
+.figures div { display: flex; flex-direction: column; }
+.figures dd { font-size: 27px; line-height: 1.2; font-variant-numeric: lining-nums; }
+.figures dt { font-size: 15px; }
 
 .band-row { display: flex; align-items: center; justify-content: space-between; gap: 32px; }
 .band-row h2 { margin-bottom: 4px; }
@@ -315,6 +333,11 @@ h2.gap { margin-top: 56px; }
     .report > div:last-child { order: -1; }
     .report-pages { height: 70vh; padding: 8px; }
     .quote blockquote { font-size: 19px; }
+    .title-band { padding: 48px 0 28px; }
+    .timeline li { grid-template-columns: 1fr; gap: 4px; padding-left: 30px; padding-bottom: 44px; }
+    .timeline li::before { left: 5px; }
+    .timeline li::after { left: 0; }
+    .figures { gap: 14px 32px; }
     .band-row { display: block; }
     .band-row .btn { margin-top: 24px; }
     .banner .wrap { bottom: 22px; }
