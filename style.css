@@ -108,8 +108,7 @@ section p + p { margin-top: 16px; }
 .quote figcaption { margin-top: 24px; }
 
 /* Pitch Competitions timeline */
-.title-band { padding: 72px 0 40px; background: var(--navy); }
-.title-band h1 { color: #fff; }
+section > p.intro { max-width: none; margin-bottom: 48px; padding-bottom: 48px; border-bottom: 1px solid var(--rule); color: var(--navy); font-size: 20px; text-wrap: pretty; }
 .timeline li { display: grid; grid-template-columns: 150px 1fr; gap: 64px; position: relative; padding-bottom: 56px; }
 .timeline li:last-child { padding-bottom: 0; }
 .timeline li::before { content: ''; position: absolute; top: 14px; bottom: -14px; left: 181px; width: 1px; background: var(--rule); }
@@ -333,7 +332,7 @@ h2.gap { margin-top: 56px; }
     .report > div:last-child { order: -1; }
     .report-pages { height: 70vh; padding: 8px; }
     .quote blockquote { font-size: 19px; }
-    .title-band { padding: 48px 0 28px; }
+    section > p.intro { margin-bottom: 36px; padding-bottom: 36px; font-size: 18px; }
     .timeline li { grid-template-columns: 1fr; gap: 4px; padding-left: 30px; padding-bottom: 44px; }
     .timeline li::before { left: 5px; }
     .timeline li::after { left: 0; }
