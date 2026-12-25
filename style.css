@@ -206,11 +206,12 @@ section > p.intro { max-width: none; margin-bottom: 48px; padding-bottom: 48px; 
 .report-count { position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%); padding: 4px 14px; background: var(--navy); color: #fff; font-size: 15px; white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
 
 /* Leadership */
-.presidents { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; font-size: 15px; line-height: 1.5; }
-.presidents > div { display: grid; grid-template-columns: 144px 1fr; gap: 20px; align-items: start; }
-.presidents img { width: 100%; aspect-ratio: 1; object-fit: cover; }
-.board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 34px 28px; margin-top: 40px; font-size: 15px; line-height: 1.5; }
-.board img { width: 144px; max-width: 100%; aspect-ratio: 1; object-fit: cover; margin-bottom: 14px; }
+.presidents { display: grid; margin-top: 72px; grid-template-columns: 1fr calc(33.333% + 117px); gap: 48px; font-size: 15px; line-height: 1.5; }
+.presidents > div { display: grid; grid-template-columns: 150px 1fr; gap: 20px; align-items: start; }
+.presidents p { max-width: 267px; text-wrap: pretty; }
+.presidents img { width: 100%; aspect-ratio: 5 / 6; object-fit: cover; }
+.board { display: grid; grid-template-columns: repeat(4, 176px); justify-content: space-between; gap: 88px 28px; margin-top: 128px; font-size: 15px; line-height: 1.5; }
+.board img { width: 150px; max-width: 100%; aspect-ratio: 5 / 6; object-fit: cover; margin-bottom: 14px; }
 .presidents h2, .board h2 { margin-bottom: 0; font-size: 18px; font-weight: 500; }
 .presidents p, .board p, section .presidents p.links, section .board p.links { font-size: 15px; }
 section p.role + p { margin-top: 8px; }
@@ -298,7 +299,8 @@ h2.gap { margin-top: 56px; }
 /* ===== Tablets ===== */
 @media (max-width: 1060px) {
     .presidents { grid-template-columns: 1fr; }
-    .board { grid-template-columns: repeat(3, 1fr); }
+    .presidents p { max-width: 68ch; }
+    .board { grid-template-columns: repeat(3, 176px); margin-top: 128px; }
 }
 
 /* ===== Phones ===== */
@@ -342,9 +344,10 @@ h2.gap { margin-top: 56px; }
     .banner .wrap { bottom: 22px; }
     .banner h1 { font-size: 32px; }
     .rows div { grid-template-columns: 1fr; gap: 6px; }
-    .board { grid-template-columns: 1fr 1fr; gap: 32px 18px; }
+    .board { grid-template-columns: 1fr 1fr; gap: 56px 18px; margin-top: 80px; }
+    .presidents { margin-top: 36px; }
     .presidents > div { grid-template-columns: 1fr; gap: 14px; }
-    .presidents img { width: 144px; }
+    .presidents img { width: 150px; }
     .facts div { grid-template-columns: 160px 1fr; }
     .events li { grid-template-columns: 80px 1fr; gap: 2px 16px; }
     .events li span:nth-child(n+3) { grid-column: 2; }
